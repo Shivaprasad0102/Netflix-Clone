@@ -4,240 +4,108 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>StreamFlix - Watch Movies Online</title>
+    <title>StreamFlix | Movies & Shows</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <!-- Navigation Bar -->
-    <header class="navbar">
+<header class="navbar">
+    <a href="index.html" class="logo">STREAM<span>FLIX</span></a>
 
-        <div class="logo">STREAM<span>FLIX</span></div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#trending">Trending</a>
+        <a href="#movies">Movies</a>
+        <a href="#mylist">My List</a>
+    </nav>
 
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#trending">Trending</a>
-            <a href="#movies">Movies</a>
-            <a href="#series">TV Shows</a>
-        </nav>
+    <div class="nav-actions">
+        <a href="login.html" class="login-link" id="accountLink">Sign In</a>
+        <a href="signup.html" class="signup-btn">Join Now</a>
+    </div>
+</header>
 
-        <div class="nav-right">
-            <span class="search-icon">⌕</span>
-            <span class="profile">S</span>
-        </div>
-
-    </header>
-
-
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-
-        <div class="hero-content">
-
-            <span class="featured">#1 FEATURED TODAY</span>
-
-            <h1>THE DARK<br>UNIVERSE</h1>
-
-            <div class="movie-info">
-                <span>2026</span>
-                <span>★ 9.2</span>
-                <span>Action | Adventure</span>
-            </div>
-
-            <p>
-                Enter a world beyond imagination.
-                Discover an unforgettable adventure
-                filled with mystery, action and excitement.
-            </p>
-
-            <div class="buttons">
-                <a href="#trending" class="play-btn">▶ Play Now</a>
-                <a href="#movies" class="info-btn">ⓘ More Info</a>
-            </div>
-
-        </div>
-
-        <div class="hero-overlay"></div>
-
-    </section>
-
-
-    <!-- Trending Section -->
-    <section class="movie-section" id="trending">
-
-        <div class="section-heading">
-            <h2>🔥 Trending Now</h2>
-            <a href="#movies">Explore All →</a>
-        </div>
-
-        <div class="movie-container">
-
-            <div class="movie-card">
-                <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=500" alt="Fantasy landscape">
-                <div class="movie-details">
-                    <h3>Lost World</h3>
-                    <span>Adventure • 2026</span>
-                </div>
-            </div>
-
-            <div class="movie-card">
-                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500" alt="Mountain adventure">
-                <div class="movie-details">
-                    <h3>Beyond Earth</h3>
-                    <span>Sci-Fi • 2025</span>
-                </div>
-            </div>
-
-            <div class="movie-card">
-                <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=500" alt="Cinema atmosphere">
-                <div class="movie-details">
-                    <h3>Dark City</h3>
-                    <span>Thriller • 2026</span>
-                </div>
-            </div>
-
-            <div class="movie-card">
-                <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=500" alt="Night sky">
-                <div class="movie-details">
-                    <h3>Night Sky</h3>
-                    <span>Mystery • 2025</span>
-                </div>
-            </div>
-
-            <div class="movie-card">
-                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=500" alt="Mountain scenery">
-                <div class="movie-details">
-                    <h3>Final Peak</h3>
-                    <span>Action • 2026</span>
-                </div>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- Popular Movies -->
-    <section class="movie-section" id="movies">
-
-        <div class="section-heading">
-            <h2>⭐ Popular Movies</h2>
-            <a href="#home">View All →</a>
-        </div>
-
-        <div class="movie-container">
-
-            <div class="movie-card">
-                <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=500" alt="Planet">
-                <div class="movie-details">
-                    <h3>Space Mission</h3>
-                    <span>Sci-Fi • 2026</span>
-                </div>
-            </div>
-
-            <div class="movie-card">
-                <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?w=500" alt="Nature">
-                <div class="movie-details">
-                    <h3>Wild Journey</h3>
-                    <span>Adventure • 2025</span>
-                </div>
-            </div>
-
-            <div class="movie-card">
-                <img src="https://images.unsplash.com/photo-1511497584788-876760111969?w=500" alt="Forest">
-                <div class="movie-details">
-                    <h3>Hidden Forest</h3>
-                    <span>Mystery • 2025</span>
-                </div>
-            </div>
-
-            <div class="movie-card">
-                <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=500" alt="Sunset">
-                <div class="movie-details">
-                    <h3>Golden Hour</h3>
-                    <span>Drama • 2026</span>
-                </div>
-            </div>
-
-            <div class="movie-card">
-                <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=500" alt="Desert">
-                <div class="movie-details">
-                    <h3>Desert Storm</h3>
-                    <span>Action • 2026</span>
-                </div>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- TV Shows -->
-    <section class="movie-section" id="series">
-
-        <div class="section-heading">
-            <h2>📺 Popular TV Shows</h2>
-            <a href="#home">View All →</a>
-        </div>
-
-        <div class="movie-container">
-
-            <div class="movie-card">
-                <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=500" alt="Ocean">
-                <div class="movie-details">
-                    <h3>Ocean Mystery</h3>
-                    <span>Drama • Series</span>
-                </div>
-            </div>
-
-            <div class="movie-card">
-                <img src="https://images.unsplash.com/photo-1511497584788-876760111969?w=500" alt="Forest">
-                <div class="movie-details">
-                    <h3>Wild Secrets</h3>
-                    <span>Mystery • Series</span>
-                </div>
-            </div>
-
-            <div class="movie-card">
-                <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=500" alt="Night">
-                <div class="movie-details">
-                    <h3>Midnight Tales</h3>
-                    <span>Fantasy • Series</span>
-                </div>
-            </div>
-
-            <div class="movie-card">
-                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500" alt="Mountains">
-                <div class="movie-details">
-                    <h3>New Horizons</h3>
-                    <span>Adventure • Series</span>
-                </div>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- Footer -->
-    <footer>
-
-        <h2>STREAM<span>FLIX</span></h2>
-
-        <p>Unlimited stories. Endless entertainment.</p>
-
-        <div class="footer-links">
-            <a href="#home">Home</a>
-            <a href="#movies">Movies</a>
-            <a href="#series">TV Shows</a>
-        </div>
-
-        <p class="copyright">
-            © 2026 StreamFlix. Created for learning purposes.
+<main>
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="tag">STREAMFLIX ORIGINAL</span>
+        <h1>THE LAST<br>GALAXY</h1>
+        <div class="meta">★ 9.1 &nbsp; | &nbsp; 2026 &nbsp; | &nbsp; Sci-Fi</div>
+        <p>
+            When the universe faces its greatest mystery,
+            one journey could change everything.
         </p>
+        <div class="hero-buttons">
+            <button class="play-btn" onclick="showMovie('The Last Galaxy')">▶ Play Now</button>
+            <a href="#trending" class="more-btn">More Details</a>
+        </div>
+    </div>
+</section>
 
-    </footer>
+<!-- Search -->
+<section class="search-area">
+    <div class="search-box">
+        <span>⌕</span>
+        <input type="search" id="searchInput"
+               placeholder="Search movies, shows and genres...">
+        <button onclick="searchMovies()">Search</button>
+    </div>
+    <p id="searchMessage">Discover your next favourite movie.</p>
+</section>
 
+<!-- Trending -->
+<section class="movie-section" id="trending">
+    <div class="heading">
+        <h2>🔥 Trending Now</h2>
+    </div>
+    <div class="movie-grid" id="trendingMovies"></div>
+</section>
+
+<!-- All movies -->
+<section class="movie-section" id="movies">
+    <div class="heading">
+        <h2>Explore Movies</h2>
+        <select id="genreFilter" onchange="filterGenre()">
+            <option value="All">All Genres</option>
+            <option value="Action">Action</option>
+            <option value="Sci-Fi">Sci-Fi</option>
+            <option value="Drama">Drama</option>
+            <option value="Adventure">Adventure</option>
+            <option value="Comedy">Comedy</option>
+        </select>
+    </div>
+    <div class="movie-grid" id="allMovies"></div>
+</section>
+
+<!-- My List -->
+<section class="movie-section" id="mylist">
+    <div class="heading">
+        <h2>❤️ My List</h2>
+    </div>
+    <div class="movie-grid" id="favoriteMovies"></div>
+</section>
+
+</main>
+
+<footer>
+    <h2>STREAM<span>FLIX</span></h2>
+    <p>Your entertainment, your universe.</p>
+    <p>© 2026 StreamFlix | Student Demo Project</p>
+</footer>
+
+<!-- Movie details popup -->
+<div class="modal" id="movieModal">
+    <div class="modal-content">
+        <button class="close-btn" onclick="closeMovie()">✕</button>
+        <h2 id="modalTitle">Movie Title</h2>
+        <p id="modalDescription"></p>
+        <p id="modalMeta"></p>
+        <button class="play-btn" onclick="alert('Demo trailer feature coming soon!')">
+            ▶ Watch Trailer
+        </button>
+    </div>
+</div>
+
+<script src="script.js"></script>
 </body>
 </html>
