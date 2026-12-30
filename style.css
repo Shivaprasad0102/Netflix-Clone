@@ -621,3 +621,15 @@ footer p {
         flex-wrap: wrap;
     }
 }
+.logo span {
+    color: #a855f7;
+}
+
+.tag {
+    color: #a855f7;
+}
+
+.play-btn,
+.signup-btn {
+    background: #7c3aed;
+}
