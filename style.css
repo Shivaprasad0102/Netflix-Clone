@@ -479,3 +479,145 @@ footer p {
         padding-right: 5%;
     }
 }
+
+/* MULTI-PAGE NAVIGATION */
+.nav-menu a.active {
+    color: #e50914;
+    font-weight: 600;
+}
+
+.page-content {
+    min-height: 75vh;
+    padding: 65px 7%;
+}
+
+.page-heading {
+    margin-bottom: 35px;
+}
+
+.page-heading h1 {
+    font-size: 40px;
+    margin: 12px 0;
+}
+
+.page-heading p {
+    color: #aaa;
+    font-size: 14px;
+}
+
+.filter-area {
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #ccc;
+    font-size: 13px;
+}
+
+.filter-area select {
+    background: #242424;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+#searchMessage {
+    color: #ccc;
+    margin-bottom: 15px;
+    font-size: 13px;
+}
+
+.browse-btn {
+    display: inline-block;
+    margin-top: 35px;
+    background: #e50914;
+    padding: 12px 20px;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+/* PROFILE PAGE */
+.profile-page {
+    min-height: 75vh;
+    padding: 55px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-card {
+    width: 100%;
+    max-width: 450px;
+    background: #202020;
+    border: 1px solid #383838;
+    border-radius: 15px;
+    padding: 40px 25px;
+    text-align: center;
+}
+
+.big-avatar {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    background: #e50914;
+    display: grid;
+    place-items: center;
+    font-size: 40px;
+    margin: 0 auto 25px;
+}
+
+.profile-card h1 {
+    margin-bottom: 10px;
+    font-size: 26px;
+}
+
+.profile-card p {
+    color: #aaa;
+    margin-bottom: 25px;
+    font-size: 13px;
+}
+
+.profile-link,
+.logout-btn {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    margin-top: 15px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.profile-link {
+    background: #333;
+    color: white;
+}
+
+.logout-btn {
+    background: #e50914;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.profile-card .back-link {
+    display: inline-block;
+    margin-top: 22px;
+}
+
+@media(max-width: 600px) {
+    .page-content {
+        padding: 40px 5%;
+    }
+
+    .page-heading h1 {
+        font-size: 30px;
+    }
+
+    .filter-area {
+        flex-wrap: wrap;
+    }
+}

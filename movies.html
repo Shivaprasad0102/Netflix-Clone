@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Movies | StreamFlix</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">STREAM<span>FLIX</span></a>
+
+    <nav class="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="movies.html" class="active">Movies</a>
+        <a href="mylist.html">❤️ My List</a>
+
+        <div class="nav-search">
+            <input type="search" id="searchInput"
+                   placeholder="Search movies...">
+            <button onclick="searchMovies()">🔍</button>
+        </div>
+    </nav>
+
+    <div class="nav-actions">
+        <a href="profile.html" class="profile-icon">👤</a>
+    </div>
+</header>
+
+<main class="page-content" id="movies">
+    <div class="page-heading">
+        <span class="tag">EXPLORE STREAMFLIX</span>
+        <h1>Discover Movies</h1>
+        <p>Find something amazing to watch.</p>
+    </div>
+
+    <div class="filter-area">
+        <label for="genreFilter">Filter by genre:</label>
+        <select id="genreFilter" onchange="filterGenre()">
+            <option value="All">All Movies</option>
+            <option value="Action">Action</option>
+            <option value="Sci-Fi">Sci-Fi</option>
+            <option value="Drama">Drama</option>
+            <option value="Adventure">Adventure</option>
+            <option value="Comedy">Comedy</option>
+        </select>
+    </div>
+
+    <p id="searchMessage"></p>
+
+    <div class="movie-grid" id="allMovies"></div>
+</main>
+
+<footer>
+    <h2>STREAM<span>FLIX</span></h2>
+    <p>Unlimited stories. Endless entertainment.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

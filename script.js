@@ -148,26 +148,33 @@ function loadMovies() {
 
 function searchMovies() {
     const input = document.getElementById("searchInput");
-    const message = document.getElementById("searchMessage");
 
-    const query = input.value.trim().toLowerCase();
+    if (!input) return;
+
+    const query = input.value.trim();
+
+    // If user searches from another page,
+    // open the Movies page with the search query.
+    if (!document.getElementById("allMovies")) {
+        window.location.href =
+            "movies.html?q=" + encodeURIComponent(query);
+        return;
+    }
 
     const results = movies.filter(movie =>
-        movie.title.toLowerCase().includes(query) ||
-        movie.genre.toLowerCase().includes(query)
+        movie.title.toLowerCase().includes(query.toLowerCase()) ||
+        movie.genre.toLowerCase().includes(query.toLowerCase())
     );
 
     displayMovies(results, "allMovies");
 
+    const message = document.getElementById("searchMessage");
+
     if (message) {
         message.textContent = query
-            ? `${results.length} movie(s) found`
+            ? `${results.length} movies found`
             : "Showing all movies";
     }
-
-    document.getElementById("movies").scrollIntoView({
-        behavior: "smooth"
-    });
 }
 
 
