@@ -9,51 +9,21 @@
 </head>
 <body>
 
-
 <header class="navbar">
+    <a href="index.html" class="logo">STREAM<span>FLIX</span></a>
 
-    <a href="index.html" class="logo">
-        STREAM<span>FLIX</span>
-    </a>
-
-    <nav class="nav-menu">
+    <nav>
         <a href="#home">Home</a>
         <a href="#trending">Trending</a>
         <a href="#movies">Movies</a>
         <a href="#mylist">My List</a>
-
-        <!-- Search beside My List -->
-        <div class="nav-search">
-            <input
-                type="search"
-                id="searchInput"
-                placeholder="Search movies..."
-            >
-            <button onclick="searchMovies()" aria-label="Search">
-                🔍
-            </button>
-        </div>
     </nav>
 
-    <!-- Icon buttons -->
     <div class="nav-actions">
-
-        <button class="icon-btn" title="Notifications">
-            🔔
-        </button>
-
-        <a href="login.html"
-           class="profile-icon"
-           id="accountLink"
-           title="My Account"
-           aria-label="My Account">
-            👤
-        </a>
-
+        <a href="login.html" class="login-link" id="accountLink">Sign In</a>
+        <a href="signup.html" class="signup-btn">Join Now</a>
     </div>
-
 </header>
-
 
 <main>
 <section class="hero" id="home">
@@ -72,7 +42,16 @@
     </div>
 </section>
 
-
+<!-- Search -->
+<section class="search-area">
+    <div class="search-box">
+        <span>⌕</span>
+        <input type="search" id="searchInput"
+               placeholder="Search movies, shows and genres...">
+        <button onclick="searchMovies()">Search</button>
+    </div>
+    <p id="searchMessage">Discover your next favourite movie.</p>
+</section>
 
 <!-- Trending -->
 <section class="movie-section" id="trending">
