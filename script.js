@@ -145,7 +145,7 @@ function loadMovies() {
     displayFavorites();
 }
 
-// SEARCH MOVIES
+
 function searchMovies() {
     const input = document.getElementById("searchInput");
     const message = document.getElementById("searchMessage");
@@ -159,14 +159,17 @@ function searchMovies() {
 
     displayMovies(results, "allMovies");
 
-    message.textContent = query
-        ? `${results.length} movie(s) found`
-        : "Showing all movies";
+    if (message) {
+        message.textContent = query
+            ? `${results.length} movie(s) found`
+            : "Showing all movies";
+    }
 
     document.getElementById("movies").scrollIntoView({
         behavior: "smooth"
     });
 }
+
 
 // LIVE SEARCH
 const searchInput = document.getElementById("searchInput");
