@@ -147,3 +147,35 @@ if (loginForm) {
 /* INITIALIZE */
 
 displayMyList();
+
+/* MOVIE SEARCH */
+
+const searchInput = document.getElementById("searchInput");
+
+if (searchInput) {
+
+    searchInput.addEventListener("input", function () {
+
+        const searchText = this.value.toLowerCase();
+
+        const movieCards = document.querySelectorAll(".movie-card");
+
+        movieCards.forEach(card => {
+
+            const movieName = card.querySelector("h3");
+
+            if (movieName) {
+
+                const name = movieName.textContent.toLowerCase();
+
+                card.style.display = name.includes(searchText)
+                    ? ""
+                    : "none";
+            }
+
+        });
+
+    });
+
+}
+
