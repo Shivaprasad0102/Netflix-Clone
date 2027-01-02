@@ -4,109 +4,177 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>StreamFlix | Movies & Shows</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="StreamFlix - Explore movies and entertainment in one place.">
+    <title>StreamFlix | Home</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
 </head>
 <body>
 
-<header class="navbar">
-    <a href="index.html" class="logo">MOVIES<span>WORLD</span></a>
-        <nav class="nav-menu">
-        <a href="index.html">Home </a>
-        <a href="movies.html">Movies  </a>
-        <a href="mylist.html">❤️ My List   </a>
-    </div>
-    <div class="nav-actions">
-        <a href="login.html" class="login-link" id="accountLink">Sign In   </a>
-        <a href="signup.html" class="signup-btn">Join Now</a>
-    </div>
-</header>
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <a href="index.html" class="logo">STREAM<span>FLIX</span></a>
 
-<main>
-<section class="hero" id="home">
-    <div class="hero-content">
-        <span class="tag">STREAMFLIX ORIGINAL</span>
-        <h1>THE LAST<br>GALAXY</h1>
-        <div class="meta">★ 9.1 &nbsp; | &nbsp; 2026 &nbsp; | &nbsp; Sci-Fi</div>
-        <p>
-            When the universe faces its greatest mystery,
-            one journey could change everything.
-        </p>
-        <div class="hero-buttons">
-            <button class="play-btn" onclick="showMovie('The Last Galaxy')">▶ Play Now</button>
-            <a href="#trending" class="more-btn">More Details</a>
+        <nav id="navLinks">
+            <a href="index.html" class="active">Home</a>
+            <a href="movies.html">Movies</a>
+            <a href="tvshows.html">TV Shows</a>
+            <a href="mylist.html">My List</a>
+        </nav>
+
+        <div class="nav-right">
+            <input type="search" id="searchInput"
+                   placeholder="Search movies...">
+            <a href="login.html" class="login-btn">Sign In</a>
+            <button class="menu-btn" id="menuBtn"
+                    aria-label="Toggle navigation">☰</button>
         </div>
-    </div>
-</section>
+    </header>
 
-<!-- Search -->
-<section class="search-area">
-    <div class="search-box">
-        <span>⌕</span>
-        <input type="search" id="searchInput"
-               placeholder="Search movies, shows and genres...">
-        <button onclick="searchMovies()">Search</button>
-    </div>
-    <p id="searchMessage">Discover your next favourite movie.</p>
-</section>
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <p class="tagline">STREAMFLIX ORIGINAL</p>
 
-<!-- Trending -->
-<section class="movie-section" id="trending">
-    <div class="heading">
-        <h2>🔥 Trending Now</h2>
-    </div>
-    <div class="movie-grid" id="trendingMovies"></div>
-</section>
+            <h1>Discover Your<br>Next Favourite Story.</h1>
 
-<!-- All movies -->
-<section class="movie-section" id="movies">
-    <div class="heading">
-        <h2>Explore Movies</h2>
-        <select id="genreFilter" onchange="filterGenre()">
-            <option value="All">All Genres</option>
-            <option value="Action">Action</option>
-            <option value="Sci-Fi">Sci-Fi</option>
-            <option value="Drama">Drama</option>
-            <option value="Adventure">Adventure</option>
-            <option value="Comedy">Comedy</option>
-        </select>
-    </div>
-    <div class="movie-grid" id="allMovies"></div>
-</section>
+            <p class="hero-description">
+                Explore exciting movies, thrilling adventures
+                and amazing entertainment.
+            </p>
 
-<!-- My List -->
-<section class="movie-section" id="mylist">
-    <div class="heading">
-        <h2>❤️ My List</h2>
-    </div>
-    <div class="movie-grid" id="favoriteMovies"></div>
-</section>
+            <div class="hero-buttons">
+                <a href="watch.html?id=1" class="btn btn-primary">
+                    ▶ Watch Now
+                </a>
 
-</main>
+                <a href="details.html?id=1" class="btn btn-secondary">
+                    ℹ More Info
+                </a>
+            </div>
+        </div>
+    </section>
 
-<footer>
-    <h2>STREAM<span>FLIX</span></h2>
-    <p>Your entertainment, your universe.</p>
-    <p>© 2026 StreamFlix | Student Demo Project</p>
-</footer>
+    <!-- TRENDING MOVIES -->
+    <main class="content">
 
-<!-- Movie details popup -->
-<div class="modal" id="movieModal">
-    <div class="modal-content">
-        <button class="close-btn" onclick="closeMovie()">✕</button>
-        <h2 id="modalTitle">Movie Title</h2>
-        <p id="modalDescription"></p>
-        <p id="modalMeta"></p>
-        <button class="play-btn" onclick="alert('Demo trailer feature coming soon!')">
-            ▶ Watch Trailer
-        </button>
-    </div>
-</div>
+        <section class="movie-section">
+            <h2>Trending Now</h2>
 
-<script src="script.js"></script>
+            <div class="movie-grid">
+
+                <article class="movie-card">
+                    <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=500"
+                         alt="Cinema screen">
+                    <div class="movie-info">
+                        <h3>Dark Horizon</h3>
+                        <p>2025 · Action · 2h 10m</p>
+                        <a href="details.html?id=1">View Details →</a>
+                    </div>
+                </article>
+
+                <article class="movie-card">
+                    <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=500"
+                         alt="Movie theatre">
+                    <div class="movie-info">
+                        <h3>Lost Kingdom</h3>
+                        <p>2024 · Adventure · 1h 55m</p>
+                        <a href="details.html?id=2">View Details →</a>
+                    </div>
+                </article>
+
+                <article class="movie-card">
+                    <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=500"
+                         alt="Cinema hall">
+                    <div class="movie-info">
+                        <h3>Final Mission</h3>
+                        <p>2025 · Thriller · 2h 05m</p>
+                        <a href="details.html?id=3">View Details →</a>
+                    </div>
+                </article>
+
+                <article class="movie-card">
+                    <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=500"
+                         alt="Movie projector">
+                    <div class="movie-info">
+                        <h3>Beyond Stars</h3>
+                        <p>2025 · Sci-Fi · 2h 15m</p>
+                        <a href="details.html?id=4">View Details →</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ACTION MOVIES -->
+        <section class="movie-section">
+            <h2>Action & Adventure</h2>
+
+            <div class="movie-grid">
+
+                <article class="movie-card">
+                    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+                         alt="Adventure landscape">
+                    <div class="movie-info">
+                        <h3>Wild Escape</h3>
+                        <p>2025 · Adventure</p>
+                        <a href="details.html?id=5">View Details →</a>
+                    </div>
+                </article>
+
+                <article class="movie-card">
+                    <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=500"
+                         alt="Fantasy landscape">
+                    <div class="movie-info">
+                        <h3>Hidden World</h3>
+                        <p>2024 · Fantasy</p>
+                        <a href="details.html?id=6">View Details →</a>
+                    </div>
+                </article>
+
+                <article class="movie-card">
+                    <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=500"
+                         alt="Night sky">
+                    <div class="movie-info">
+                        <h3>Night Journey</h3>
+                        <p>2025 · Mystery</p>
+                        <a href="details.html?id=7">View Details →</a>
+                    </div>
+                </article>
+
+                <article class="movie-card">
+                    <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=500"
+                         alt="Sunset landscape">
+                    <div class="movie-info">
+                        <h3>Last Sunrise</h3>
+                        <p>2024 · Drama</p>
+                        <a href="details.html?id=8">View Details →</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <h2 class="footer-logo">STREAM<span>FLIX</span></h2>
+        <p>Entertainment made simple.</p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="movies.html">Movies</a>
+            <a href="tvshows.html">TV Shows</a>
+            <a href="mylist.html">My List</a>
+        </div>
+
+        <p class="copyright">
+            © 2027 StreamFlix Demo Project. For educational purposes.
+        </p>
+    </footer>
+
+    <script src="js/main.js"></script>
+
 </body>
-<p>
-    CineVerse is an independent student demo project.
-    Not affiliated with any streaming service.
-</p>
 </html>
