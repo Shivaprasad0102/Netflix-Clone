@@ -1,0 +1,101 @@
+
+@media (max-width: 900px) {
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .navbar nav {
+        gap: 15px;
+    }
+
+    .movie-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero {
+        min-height: 400px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 15px 4%;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .navbar nav {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        padding: 20px 0;
+        gap: 20px;
+    }
+
+    .navbar nav.show {
+        display: flex;
+    }
+
+    .nav-right {
+        gap: 8px;
+    }
+
+    #searchInput {
+        width: 110px;
+        padding: 8px;
+    }
+
+    .login-btn {
+        padding: 8px 10px;
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 390px;
+        padding: 35px 5%;
+        background-position: center;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .movie-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .movie-card img {
+        height: 150px;
+    }
+
+    .movie-info {
+        padding: 10px;
+    }
+
+    .movie-info h3 {
+        font-size: 15px;
+    }
+
+    .movie-section h2 {
+        font-size: 20px;
+    }
+
+    .footer-links {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 360px) {
+    .movie-grid {
+        grid-template-columns: 1fr;
+    }
+}
