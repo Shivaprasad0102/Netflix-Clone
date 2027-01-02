@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreamFlix | Login</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">STREAM<span>FLIX</span></a>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="mylist.html">My List</a>
+        <a href="login.html" class="active">Login</a>
+    </nav>
+
+    <button class="menu-btn" id="menuBtn">☰</button>
+</header>
+
+<main class="login-page">
+
+    <div class="login-box">
+
+        <h1>Sign In</h1>
+
+        <form id="loginForm">
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Email address"
+                required
+            >
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Password"
+                required
+                minlength="4"
+            >
+
+            <button type="submit" class="btn btn-red">
+                Sign In
+            </button>
+
+        </form>
+
+        <p id="loginMessage" class="login-message"></p>
+
+        <p>
+            New to StreamFlix?
+            <a href="index.html" style="color:white">
+                Explore movies
+            </a>
+        </p>
+
+        <p>
+            This is an educational demo login.
+            No real account is created and no password is stored.
+        </p>
+
+    </div>
+
+</main>
+
+<footer>
+    <h2>STREAMFLIX</h2>
+    <p>Entertainment made simple.</p>
+    <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="mylist.html">My List</a>
+    </div>
+    <p>© 2027 StreamFlix Demo Project.</p>
+</footer>
+
+<script src="js/main.js"></script>
+
+</body>
+</html>
